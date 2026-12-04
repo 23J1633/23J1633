@@ -1,6 +1,6 @@
-[![JIZai（@23J1633）｜摄影、语音与开发工具。右侧是《檐下折线》的中性显影和调色成片。](./assets/jizai-cover.png)](https://www.23j1633.xyz/ai-raw-colorist/#photos)
+[![JIZai（@23J1633）｜摄影、语音与开发工具。右侧是《檐下折线》的中性显影和调色成片。](./assets/jizai-cover.png)](https://github.com/23J1633/ai-raw-colorist#实拍对比)
 
-封面这两张照片来自同一张 RAW。深圳大芬油画村的檐角把画面分成了蓝天、阳光和阴影。点开封面，可以看《檐下折线》的大图和其他实拍样片。
+封面这两张照片来自同一张 RAW。深圳大芬油画村的檐角把画面分成了蓝天、阳光和阴影。点开封面，可以查看《檐下折线》两种显影效果的大图。
 
 [个人网站](https://www.23j1633.xyz/) · [全部仓库](https://github.com/23J1633?tab=repositories) · [GitHub 成就](https://github.com/23J1633?tab=achievements)
 
