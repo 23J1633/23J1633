@@ -1,4 +1,4 @@
-[![JIZai 的个人网站](assets/jizai-wave.webp)](https://www.23j1633.xyz/)
+[![JIZai 的个人网站](assets/jizai-code.webp)](https://www.23j1633.xyz/)
 
 ## [我的个人网站 ↗](https://www.23j1633.xyz/)
 
