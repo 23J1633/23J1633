@@ -1,14 +1,18 @@
-[![JIZai（@23J1633）｜摄影、语音与开发工具。右侧是《檐下折线》的中性显影和调色成片。](./assets/jizai-cover.png)](https://github.com/23J1633/ai-raw-colorist#实拍对比)
+[![JIZai · 粒子网格沿蓝色曲面弯折，在橙色光环处汇聚。点击进入个人网站。](assets/jizai-field.webp)](https://www.23j1633.xyz/)
 
-封面这两张照片来自同一张 RAW。深圳大芬油画村的檐角把画面分成了蓝天、阳光和阴影。点开封面，可以查看《檐下折线》两种显影效果的大图。
+## [我的个人网站 ↗](https://www.23j1633.xyz/)
 
-[个人网站](https://www.23j1633.xyz/) · [全部仓库](https://github.com/23J1633?tab=repositories) · [GitHub 成就](https://github.com/23J1633?tab=achievements)
+你好，我是 JIZai。你可以从主页[认识我](https://www.23j1633.xyz/about)，也可以先翻翻影像志。那里有广州动物园里梳理羽毛的鸟，也有徐州大龙湖枝头的光。
 
-## 我做的工具
+<table>
+  <tr>
+    <td width="50%"><a href="https://www.23j1633.xyz/"><img src="assets/website-home.jpg" alt="个人网站首页，夜色中的地球弧面上方显示着头像和名字"></a></td>
+    <td width="50%"><a href="https://www.23j1633.xyz/photography/enter"><img src="assets/website-gallery.jpg" alt="摄影作品集《光的余韵》，打开时展出鸟类摄影《墨韵·梳翎》"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.23j1633.xyz/"><strong>个人主页 ↗</strong></a><br><sub>23J1633.xyz</sub></td>
+    <td><a href="https://www.23j1633.xyz/photography/enter"><strong>摄影作品集 ↗</strong></a><br><sub>NOCTURNE ／ 影像志</sub></td>
+  </tr>
+</table>
 
-| 项目 | 可以用它做什么 |
-| --- | --- |
-| [RAW Studio](https://github.com/23J1633/ai-raw-colorist) | 把 RAW 和调色想法交给 Codex，在本地比较原图与成片，再把可编辑的 XMP 带回 Lightroom Classic。 |
-| [PhoneMIC](https://github.com/23J1633/PhoneMIC) | 对着安卓手机说话，文字就能出现在 Windows 当前的输入框里。语音识别在手机上离线完成。 |
-| [RWB-HTMLtoPPT](https://github.com/23J1633/RWB-HTMLtoPPT) | 在 VS Code 里用 AI 生成 HTML 幻灯片，逐页调整排版，再导出演示文稿。 |
-| [A2Switch](https://github.com/23J1633/A2Switch) | 在一个桌面应用里配置 Claude Code、Codex 和 DeepSeek Harness 的桥接器，查看进程状态并配对远程设备。 |
+我也做了一些工具，比如给照片调色的 [RAW Studio](https://github.com/23J1633/ai-raw-colorist)，以及在 VS Code 里制作演示文稿的 [RWB-HTMLtoPPT](https://github.com/23J1633/RWB-HTMLtoPPT)。
